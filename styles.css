@@ -1,0 +1,5 @@
+html, body { margin:0; height:100%; overflow:hidden; background:#07060d; }
+canvas { display:block; width:100vw; height:100vh; height:100dvh; touch-action:none; }
+#pad { position:fixed; bottom:8px; left:0; right:0; display:none; justify-content:center; gap:8px; }
+#pad button { width:52px; height:48px; font-size:18px; color:#fff; background:#14111fcc; border:1px solid #d9b56d; border-radius:10px; touch-action:manipulation; }
+@media (pointer:coarse) { #pad { display:flex; } }
